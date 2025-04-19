@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBK32.inf||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|solutionrelative:DBK32.inf||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBK64.inf||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|solutionrelative:DBK64.inf||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\ultimap2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|solutionrelative:ultimap2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBKDrvr.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43A80578-B904-4A6C-8615-528B288CBF12}|DBKKernel.vcxproj|solutionrelative:DBKDrvr.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\build\\10.0.26100.0\\WindowsDriver.Common.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBK32.inf",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBK32.inf",
+              "RelativeDocumentMoniker": "DBK32.inf",
+              "ToolTip": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBK32.inf",
+              "RelativeToolTip": "DBK32.inf",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002933|",
+              "WhenOpened": "2025-01-11T21:18:08.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ultimap2.c",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\ultimap2.c",
+              "RelativeDocumentMoniker": "ultimap2.c",
+              "ToolTip": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\ultimap2.c",
+              "RelativeToolTip": "ultimap2.c",
+              "ViewState": "AgIAAHcGAAAAAAAAAAASwJgGAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-01-11T15:49:30.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBKDrvr.c",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBKDrvr.c",
+              "RelativeDocumentMoniker": "DBKDrvr.c",
+              "ToolTip": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBKDrvr.c",
+              "RelativeToolTip": "DBKDrvr.c",
+              "ViewState": "AgIAAMkAAAAAAAAAAAASwN0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-01-11T15:49:08.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WindowsDriver.Common.targets",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\build\\10.0.26100.0\\WindowsDriver.Common.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\build\\10.0.26100.0\\WindowsDriver.Common.targets",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\build\\10.0.26100.0\\WindowsDriver.Common.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\build\\10.0.26100.0\\WindowsDriver.Common.targets",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAjwAQBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-01-11T15:46:31.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBK64.inf",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBK64.inf",
+              "RelativeDocumentMoniker": "DBK64.inf",
+              "ToolTip": "C:\\Users\\Cedric\\Desktop\\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\\DBKKernel\\DBK64.inf",
+              "RelativeToolTip": "DBK64.inf",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwE4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002933|",
+              "WhenOpened": "2025-01-11T15:45:26.417Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+﻿  Building 'DBKKernel' with toolset 'WindowsKernelModeDriver10.0' and the 'Desktop' target platform.
+  Stamping x64\Releasewithoutsig\DBK64.inf
+  Stamping [Version] section with DriverVer=01/11/2025,22.29.30.344
+  Assembling amd64\dbkfunca.asm...
+  Assembling amd64\debuggera.asm...
+  Assembling amd64\noexceptionsa.asm...
+  Assembling amd64\ultimapa.asm...
+  Assembling amd64\vmxhelpera.asm...
+  Assembling amd64\vmxoffloada.asm...
+  DBKDrvr.c
+  DBKFunc.c
+  debugger.c
+  deepkernel.c
+  interruptHook.c
+  IOPLDispatcher.c
+  memscan.c
+  noexceptions.c
+  processlist.c
+  threads.c
+  ultimap.c
+  ultimap2.c
+  apic.c
+  vmxhelper.c
+  vmxoffload.c
+  Code wird generiert...
+  DBKKernel.vcxproj -> C:\Users\Cedric\Desktop\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\Cheat Engine\bin\deezNutz64.sys
+  
+  The following certificates were considered:
+      Issued to: WDKTestCert Cedric,133806758268322708
+  
+      Issued by: WDKTestCert Cedric,133806758268322708
+  
+      Expires:   Sat Jan 06 01:00:00 2035
+  
+      SHA1 hash: 887C9F41E95A3BF985C1B7DF9AC23B08CC768E80
+  
+  
+      Issued to: WDKTestCert Cedric,133811045028438790
+  
+      Issued by: WDKTestCert Cedric,133811045028438790
+  
+      Expires:   Thu Jan 11 01:00:00 2035
+  
+      SHA1 hash: 348C6F1B98AF03DF49AD77E268DE092B98593450
+  
+  
+  After EKU filter, 2 certs were left.
+  After expiry filter, 2 certs were left.
+  After Hash filter, 1 certs were left.
+  After Private Key filter, 1 certs were left.
+  The following certificate was selected:
+      Issued to: WDKTestCert Cedric,133811045028438790
+  
+      Issued by: WDKTestCert Cedric,133811045028438790
+  
+      Expires:   Thu Jan 11 01:00:00 2035
+  
+      SHA1 hash: 348C6F1B98AF03DF49AD77E268DE092B98593450
+  
+  
+  Done Adding Additional Store
+  Successfully signed: C:\Users\Cedric\Desktop\cheat-engine-a80e4399db2610765e4895665ce363d93ba93081\Cheat Engine\bin\deezNutz64.sys
+  
+  
+  Number of files successfully Signed: 1
+  
+  Number of warnings: 0
+  
+  Number of errors: 0
+  

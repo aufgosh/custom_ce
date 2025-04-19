@@ -1,0 +1,81 @@
+;
+; deezNutz64.inf
+;
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=System
+ClassGuid={4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider=%ManufacturerName%
+CatalogFile=deezNutz64.cat
+DriverVer= ; TODO: set DriverVer in stampinf property pages
+PnpLockdown=1
+
+[DestinationDirs]
+DefaultDestDir = 12
+deezNutz64_Device_CoInstaller_CopyFiles = 11
+
+; ================= Class section =====================
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+deezNutz64.sys  = 1,,
+WdfCoInstaller$KMDFCOINSTALLERVERSION$.dll=1 ; make sure the number matches with SourceDisksNames
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%ManufacturerName%=Standard,NT$ARCH$
+
+[Standard.NT$ARCH$]
+%deezNutz64.DeviceDesc%=deezNutz64_Device, Root\deezNutz64 ; TODO: edit hw-id
+
+[deezNutz64_Device.NT]
+CopyFiles=Drivers_Dir
+
+[Drivers_Dir]
+deezNutz64.sys
+
+;-------------- Service installation
+[deezNutz64_Device.NT.Services]
+AddService = deezNutz64,%SPSVCINST_ASSOCSERVICE%, deezNutz64_Service_Inst
+
+; -------------- deezNutz64 driver install sections
+[deezNutz64_Service_Inst]
+DisplayName    = %deezNutz64.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %12%\deezNutz64.sys
+PnpLockdown=1
+
+;
+;--- deezNutz64_Device Coinstaller installation ------
+;
+
+[deezNutz64_Device.NT.CoInstallers]
+AddReg=deezNutz64_Device_CoInstaller_AddReg
+CopyFiles=deezNutz64_Device_CoInstaller_CopyFiles
+
+[deezNutz64_Device_CoInstaller_AddReg]
+HKR,,CoInstallers32,0x00010000, "WdfCoInstaller$KMDFCOINSTALLERVERSION$.dll,WdfCoInstaller"
+
+[deezNutz64_Device_CoInstaller_CopyFiles]
+WdfCoInstaller$KMDFCOINSTALLERVERSION$.dll
+
+[deezNutz64_Device.NT.Wdf]
+KmdfService =  deezNutz64, deezNutz64_wdfsect
+[deezNutz64_wdfsect]
+KmdfLibraryVersion = $KMDFVERSION$
+
+[Strings]
+SPSVCINST_ASSOCSERVICE= 0x00000002
+ManufacturerName="aufgosh" ;TODO: Replace with your manufacturer name
+ClassName="System" ; TODO: edit ClassName
+DiskName = "deezNutz64 Installation Disk"
+deezNutz64.DeviceDesc = "deezNutz64 Device"
+deezNutz64.SVCDESC = "deezNutz64 Service"
